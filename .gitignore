@@ -1,0 +1,4 @@
+echo # Ignorar arquivos de ambiente > .gitignore
+echo .env >> .gitignore
+echo estoque-service/.env >> .gitignore
+echo faturamento-service/.env >> .gitignore
